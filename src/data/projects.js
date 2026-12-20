@@ -39,7 +39,7 @@ const projects = [
       "/images/wnba-reference/WNBARefPlayers.png",
       "/images/wnba-reference/WNBARefPlayerDetail.png",
     ],
-    link: "https://github.com/RyanS2025/WNBA-Reference",
+    link: "https://github.com/ryanbsinha/WNBA-Reference",
     domain: null,
   },
   { // BBAL Sim
@@ -58,7 +58,7 @@ const projects = [
       "/images/NBASim/BBALSimAwards.webp",
       "/images/NBASim/BBALSimCoaching.webp",
     ],
-    link: "https://github.com/RyanS2025/Basketball-Season-Simulation",
+    link: "https://github.com/ryanbsinha/Basketball-Season-Simulation",
     domain: "https://basketball-season-simulation.vercel.app/",
     featured: true,
     active: true
@@ -78,7 +78,7 @@ const projects = [
       "/images/backyard/BackyardCategories.webp",
       "/images/backyard/BackyardClubPage.webp",
     ],
-    link: "https://github.com/RyanS2025/Backyard",
+    link: "https://github.com/ryanbsinha/Backyard",
     domain: "https://explorethebackyard.com",
     featured: true,
     active: true
@@ -134,7 +134,7 @@ const projects = [
       "/images/ghost-aquarium/GhostAquariumWokwi.webp",
       "/images/ghost-aquarium/GhostAquariumEnclosure.webp",
     ],
-    link: "https://github.com/RyanS2025/ghost-aquarium",
+    link: "https://github.com/ryanbsinha/ghost-aquarium",
     domain: null,
     featured: true, // took WNBA Reference's Home slot: solo, real engineering, and a live visual
     wip: true,
