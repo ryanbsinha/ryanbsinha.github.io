@@ -1,4 +1,4 @@
-# ryans2025.github.io
+# ryanbsinha.github.io
 
 My personal portfolio website — built with React, Tailwind CSS, and React Router, deployed on GitHub Pages.
 
@@ -30,8 +30,8 @@ I'm Ryan Sinha, a second-year Computer Science & Business student at Northeaster
 
 ```bash
 # Clone the repo
-git clone https://github.com/ryans2025/ryans2025.github.io.git
-cd ryans2025.github.io/my-app
+git clone https://github.com/ryanbsinha/ryanbsinha.github.io.git
+cd ryanbsinha.github.io/my-app
 
 # Install dependencies
 npm install
@@ -68,7 +68,7 @@ src/
 The site is deployed to GitHub Pages. To deploy:
 
 ```bash
-cd ryans2025.github.io/my-app
+cd ryanbsinha.github.io/my-app
 npm run build
 npm run deploy
 ```
