@@ -20,7 +20,7 @@ const resumeData = {
     links: [
       { label: "ryansinha.dev", href: "https://ryansinha.dev" },
       { label: "linkedin.com/in/ryan-sinha-306986387", href: "https://www.linkedin.com/in/ryan-sinha-306986387" },
-      { label: "github.com/RyanS2025", href: "https://github.com/RyanS2025" },
+      { label: "github.com/ryanbsinha", href: "https://github.com/ryanbsinha" },
     ],
   },
 
@@ -92,8 +92,8 @@ const resumeData = {
       name: "BBAL Sim",
       role: "Solo Developer",
       link: {
-        label: "github.com/RyanS2025/Basketball-Season-Simulation",
-        href: "https://github.com/RyanS2025/Basketball-Season-Simulation",
+        label: "github.com/ryanbsinha/Basketball-Season-Simulation",
+        href: "https://github.com/ryanbsinha/Basketball-Season-Simulation",
       },
       tech: "Basketball League Simulation Engine  ·  TypeScript, Python",
       dates: "October 2025 – August 2026",
