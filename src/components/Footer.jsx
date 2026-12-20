@@ -9,7 +9,7 @@ export default function Footer() {
           Get in touch →
         </Link>
         <div className="flex items-center gap-5 text-sm text-mute">
-          <a href="https://github.com/RyanS2025" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <a href="https://github.com/ryanbsinha" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <FaGithub className="text-xl hover:text-ink transition-colors" />
           </a>
           <a href="https://www.linkedin.com/in/ryan-sinha-306986387/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
