@@ -13,7 +13,7 @@ const links = [
 ];
 
 const socials = [
-  { href: "https://github.com/RyanS2025", label: "GitHub", Icon: FaGithub },
+  { href: "https://github.com/ryanbsinha", label: "GitHub", Icon: FaGithub },
   { href: "https://www.linkedin.com/in/ryan-sinha-306986387/", label: "LinkedIn", Icon: FaLinkedin },
 ];
 
